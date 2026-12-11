@@ -59,7 +59,7 @@
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.767.0",
     "enqueuer": "^6.0.3",
-    "mongodb": "^6.15.0",
+    "mongodb": "^7.9.0",
     "pg": "^8.14.1"
   }
 }
